@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣 2026–2027 全台活動可愛小指南 🎈</title>
+  <!-- Google Fonts: Zen Maru Gothic (圓體) + Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Zen Maru Gothic"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FFF9F2',
+            cocoa: {
+              DEFAULT: '#5C4B43',
+              light: '#8A756B',
+              soft: '#F3EAE0',
+            },
+            strawberry: {
+              DEFAULT: '#FF8FAB',
+              dark: '#FF6B91',
+              light: '#FFE5EC',
+            },
+            peach: {
+              DEFAULT: '#FFB38A',
+              light: '#FFF0E6',
+            },
+            mint: {
+              DEFAULT: '#80D8C3',
+              dark: '#52C4AA',
+              light: '#E3F8F3',
+            },
+            skycute: {
+              DEFAULT: '#89C2FF',
+              dark: '#5EA8FF',
+              light: '#E8F3FF',
+            },
+            lemon: {
+              DEFAULT: '#FFE066',
+              light: '#FFF8D6',
+            },
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Zen Maru Gothic', 'Noto Sans TC', sans-serif;
+      background-color: #FFF9F2;
+      color: #5C4B43;
+      /* 柔和圓點手繪感背景 */
+      background-image: radial-gradient(#F2E4D4 1.5px, transparent 1.5px);
+      background-size: 28px 28px;
+    }
+
+    /* 隱藏水平捲軸但保持滑動 */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* 可愛貼紙立體陰影 */
+    .sticker-shadow {
+      box-shadow: 0 6px 0 #EEDFD0, 0 12px 24px rgba(92, 75, 67, 0.08);
+    }
+    .btn-candy {
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease;
+      box-shadow: 0 4px 0 rgba(92, 75, 67, 0.14);
+    }
+    .btn-candy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 0 rgba(92, 75, 67, 0.14);
+    }
+    .btn-candy:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 rgba(92, 75, 67, 0.14);
+    }
+
+    /* 活動卡片微彈跳 */
+    .event-card {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+      box-shadow: 0 6px 0 #EFE2D4, 0 10px 20px rgba(92, 75, 67, 0.06);
+    }
+    .event-card:hover {
+      transform: translateY(-6px) rotate(-0.3deg);
+      box-shadow: 0 12px 0 #EBD7C5, 0 18px 28px rgba(92, 75, 67, 0.10);
+    }
+
+    /* 雲朵與星星漂浮動畫 */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(8px) rotate(-4deg); }
+    }
+    .animate-float { animation: floatSlow 4.5s ease-in-out infinite; }
+    .animate-float-rev { animation: floatReverse 5.2s ease-in-out infinite; }
+
+    /* 愛心收藏跳動動畫 */
+    @keyframes heartPop {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.45) rotate(-10deg); }
+      70% { transform: scale(0.9) rotate(6deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+    .heart-pop { animation: heartPop 0.42s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+    /* 彈窗進場動畫 */
+    @keyframes modalPopIn {
+      from { opacity: 0; transform: scale(0.9) translateY(18px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-pop { animation: modalPopIn 0.28s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-strawberry selection:text-white">
+
+  <!-- ==========================================
+       1. 頂部可愛導覽列
+       ========================================== -->
+  <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b-2 border-[#F2E4D4]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between gap-3">
+      <!-- Logo -->
+      <a href="#" id="logoResetBtn" class="flex items-center gap-2.5 group">
+        <span class="w-10 h-10 rounded-2xl bg-gradient-to-br from-strawberry to-peach flex items-center justify-center text-xl shadow-sm group-hover:rotate-12 transition-transform">
+          🎪
+        </span>
+        <div class="leading-tight">
+          <div class="font-black text-cocoa text-base sm:text-lg tracking-wide">
+            台灣活動小指南
+          </div>
+          <div class="text-[11px] font-bold text-strawberry-dark tracking-wider">
+            2026–2027 可愛收藏版
+          </div>
+        </div>
+      </a>
+
+      <!-- 快速切換：全部活動 / 我的收藏 -->
+      <div class="flex items-center gap-2">
+        <button
+          id="navAllBtn"
+          type="button"
+          class="btn-candy px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-lemon text-cocoa border-2 border-[#F0C83C] cursor-pointer"
+        >
+          🎈 全部活動
+        </button>
+        <button
+          id="navFavBtn"
+          type="button"
+          class="btn-candy inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-strawberry-light text-strawberry-dark border-2 border-strawberry/40 cursor-pointer"
+        >
+          <span id="navFavHeart">❤️</span>
+          <span class="hidden sm:inline">我的收藏</span>
+          <span class="sm:hidden">收藏</span>
+          <span id="favoriteCountBadge" class="inline-flex items-center justify-center min-w-[20px] h-[20px] px-1.5 rounded-full bg-strawberry-dark text-white text-xs font-black">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       2. Hero 視覺區（粉彩漸層 + 漂浮雲朵星星 + 波浪底邊）
+       ========================================== -->
+  <header class="relative bg-gradient-to-br from-[#FFE5EC] via-[#FFF3E0] to-[#E3F8F3] pt-10 pb-20 sm:pt-14 sm:pb-24 overflow-hidden">
+    <!-- 可愛漂浮貼紙裝飾 -->
+    <div class="pointer-events-none select-none absolute top-6 left-[6%] text-4xl sm:text-5xl opacity-80 animate-float">☁️</div>
+    <div class="pointer-events-none select-none absolute top-14 right-[8%] text-3xl sm:text-5xl opacity-85 animate-float-rev">🎈</div>
+    <div class="pointer-events-none select-none absolute bottom-16 left-[12%] text-2xl sm:text-3xl opacity-85 animate-float-rev">✨</div>
+    <div class="pointer-events-none select-none absolute bottom-20 right-[12%] text-3xl sm:text-4xl opacity-80 animate-float">⭐</div>
+    <div class="pointer-events-none select-none absolute top-1/2 left-[2%] text-2xl opacity-60 animate-float hidden md:block">🌸</div>
+    <div class="pointer-events-none select-none absolute top-1/3 right-[3%] text-2xl opacity-60 animate-float-rev hidden md:block">🎡</div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <!-- 頂部小貼紙 -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border-2 border-strawberry/30 text-strawberry-dark text-xs sm:text-sm font-bold shadow-sm mb-5">
+        <span>🍓</span> 一起收集全台最棒的節慶與回憶吧！
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-black text-cocoa leading-tight tracking-tight">
+        台灣 <span class="text-strawberry-dark">2026–2027</span><br class="sm:hidden" /> 全台活動可愛小指南
+      </h1>
+      <p class="mt-3 sm:mt-4 text-sm sm:text-lg font-medium text-cocoa-light max-w-2xl mx-auto leading-relaxed">
+        從跨年煙火、浪漫燈會、澎湖花火到熱氣球嘉年華，資訊超級詳細清楚，幫你輕鬆安排下一趟開心小旅行 ✨
+      </p>
+
+      <!-- 可愛膠囊型即時關鍵字搜尋框 -->
+      <div class="mt-7 max-w-xl mx-auto">
+        <div class="relative flex items-center">
+          <span class="absolute left-5 text-lg pointer-events-none">🔍</span>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="輸入關鍵字找活動（例如：燈會、花火、高雄、免費）..."
+            class="w-full pl-12 pr-20 py-4 rounded-full bg-white text-cocoa placeholder:text-[#B5A197] text-sm sm:text-base font-medium border-2 border-peach/60 focus:border-strawberry focus:outline-none focus:ring-4 focus:ring-strawberry/20 sticker-shadow transition"
+          />
+          <button
+            id="clearSearchBtn"
+            type="button"
+            class="hidden absolute right-3 px-3.5 py-1.5 rounded-full bg-strawberry-light hover:bg-strawberry text-strawberry-dark hover:text-white text-xs font-bold transition cursor-pointer"
+          >
+            清除 ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- 即時數據小貼紙（總活動數 / 即將登場 / 免費活動數） -->
+      <div class="mt-7 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-bold">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border-2 border-skycute/50 text-cocoa shadow-sm">
+          <span class="text-base">🗂️</span>
+          <span>收錄總活動 <strong id="statTotal" class="text-skycute-dark text-base mx-0.5">21</strong> 場</span>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border-2 border-peach/60 text-cocoa shadow-sm">
+          <span class="text-base">⏳</span>
+          <span>目前符合 <strong id="statShown" class="text-[#F07C41] text-base mx-0.5">21</strong> 場</span>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border-2 border-mint/70 text-cocoa shadow-sm">
+          <span class="text-base">🎁</span>
+          <span>免費參加 <strong id="statFree" class="text-mint-dark text-base mx-0.5">0</strong> 場</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 可愛波浪底邊分隔線 -->
+    <div class="absolute bottom-0 left-0 right-0 leading-none pointer-events-none">
+      <svg class="w-full h-10 sm:h-14 fill-cream" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,64L60,69.3C120,75,240,85,360,80C480,75,600,53,720,53.3C840,53,960,75,1080,85.3C1200,96,1320,96,1380,96L1440,96L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z"></path>
+      </svg>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       3. 清楚的多重篩選區（圓潤藥丸按鈕）
+       ========================================== -->
+  <section class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 -mt-4 relative z-20">
+    <div class="bg-white rounded-3xl border-2 border-[#F2E4D4] p-4 sm:p-6 sticker-shadow space-y-4">
+      <!-- 地區篩選 -->
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+        <span class="text-xs sm:text-sm font-black text-cocoa shrink-0 w-20 flex items-center gap-1">
+          <span>📍</span> 地區
+        </span>
+        <div id="regionFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <!-- JS 動態生成 -->
+        </div>
+      </div>
+
+      <div class="border-t-2 border-dashed border-[#F5EAE0]"></div>
+
+      <!-- 類型篩選 -->
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+        <span class="text-xs sm:text-sm font-black text-cocoa shrink-0 w-20 flex items-center gap-1">
+          <span>🎨</span> 類型
+        </span>
+        <div id="categoryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <!-- JS 動態生成 -->
+        </div>
+      </div>
+
+      <div class="border-t-2 border-dashed border-[#F5EAE0]"></div>
+
+      <!-- 時間軸 / 票價篩選 -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+          <span class="text-xs sm:text-sm font-black text-cocoa shrink-0 w-20 flex items-center gap-1">
+            <span>🗓️</span> 時間票價
+          </span>
+          <div id="timeFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+            <!-- JS 動態生成 -->
+          </div>
+        </div>
+
+        <button
+          id="quickResetBtn"
+          type="button"
+          class="hidden self-start sm:self-center text-xs font-bold text-strawberry-dark hover:underline px-2 py-1 cursor-pointer shrink-0"
+        >
+          ↺ 清除篩選
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. 活動卡片網格 (Grid 排版)
+       ========================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+    <!-- 收藏模式提示條 -->
+    <div id="favBanner" class="hidden mb-6 rounded-2xl bg-strawberry-light border-2 border-strawberry/40 px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2 text-sm font-bold text-strawberry-dark">
+        <span class="text-lg">💝</span>
+        <span>目前正在瀏覽「我的收藏」清單</span>
+      </div>
+      <button id="exitFavBtn" type="button" class="text-xs font-bold bg-white text-strawberry-dark px-3 py-1.5 rounded-full border border-strawberry/30 hover:bg-strawberry hover:text-white transition cursor-pointer">
+        看全部活動
+      </button>
+    </div>
+
+    <!-- 卡片網格：手機 1 欄、平板 2 欄、桌機 3 欄 -->
+    <div id="eventsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+      <!-- 由 JavaScript 動態渲染 -->
+    </div>
+
+    <!-- 可愛空狀態提示 -->
+    <div id="emptyState" class="hidden py-16 sm:py-20 text-center bg-white rounded-3xl border-2 border-dashed border-[#EBDAD0] max-w-xl mx-auto">
+      <div class="text-6xl mb-4 animate-float">🧸</div>
+      <h3 class="text-xl font-black text-cocoa">哎呀！找不到符合條件的活動耶</h3>
+      <p class="mt-2 text-sm font-medium text-cocoa-light px-6">
+        要不要試著換個關鍵字，或是把篩選條件重設一下呢？
+      </p>
+      <button
+        id="resetAllFiltersBtn"
+        type="button"
+        class="btn-candy mt-6 px-6 py-3 rounded-full bg-strawberry text-white font-bold text-sm border-2 border-strawberry-dark cursor-pointer"
+      >
+        ✨ 重設所有篩選條件
+      </button>
+    </div>
+  </main>
+
+  <!-- ==========================================
+       5. 可愛頁尾
+       ========================================== -->
+  <footer class="mt-10 bg-white border-t-2 border-[#F2E4D4] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center space-y-2">
+      <p class="font-black text-cocoa text-base flex items-center justify-center gap-2">
+        <span>🎈</span> 台灣 2026–2027 全台活動可愛小指南 <span>🎪</span>
+      </p>
+      <p class="text-xs sm:text-sm text-cocoa-light max-w-xl mx-auto leading-relaxed">
+        小提醒：本網站活動時間、卡司、交通與票價資訊僅供參考，出發前請務必再次確認各主辦單位官方最新公告喔！
+      </p>
+      <p class="text-xs text-[#B5A197] pt-1 font-medium">
+        Made with 💖 for Taiwan Travelers • © 2026–2027
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       6. 超詳細資訊彈窗 (Modal)
+       ========================================== -->
+  <div id="eventModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6">
+    <!-- 背景遮罩 -->
+    <div id="modalBackdrop" class="absolute inset-0 bg-[#5C4B43]/45 backdrop-blur-sm"></div>
+
+    <!-- 彈窗卡片 -->
+    <div class="relative z-10 w-full max-w-2xl bg-cream rounded-[2rem] border-4 border-white shadow-2xl overflow-hidden modal-pop flex flex-col max-h-[90vh]">
+      <!-- 頂部可愛色彩封面 -->
+      <div id="modalBanner" class="relative p-6 sm:p-7 bg-strawberry-light border-b-2 border-white">
+        <button
+          id="closeModalBtn"
+          type="button"
+          aria-label="關閉彈窗"
+          class="btn-candy absolute top-4 right-4 w-10 h-10 rounded-full bg-white text-cocoa flex items-center justify-center font-black text-lg cursor-pointer"
+        >
+          ✕
+        </button>
+
+        <div class="flex flex-wrap items-center gap-2 mb-3 pr-10">
+          <span id="modalCategoryBadge" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white text-cocoa text-xs font-bold shadow-sm">
+            🎆 節慶
+          </span>
+          <span id="modalRegionBadge" class="inline-flex items-center px-3 py-1 rounded-full bg-white/80 text-cocoa text-xs font-bold">
+            📍 北部
+          </span>
+          <span id="modalPriceBadge" class="inline-flex items-center px-3 py-1 rounded-full bg-mint-light text-mint-dark text-xs font-black">
+            免費參加
+          </span>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <span id="modalEmoji" class="text-4xl sm:text-5xl shrink-0">🎪</span>
+          <h2 id="modalTitle" class="text-xl sm:text-2xl font-black text-cocoa leading-snug">
+            活動名稱
+          </h2>
+        </div>
+      </div>
+
+      <!-- 內文（可捲動） -->
+      <div class="p-5 sm:p-7 space-y-5 overflow-y-auto">
+        <!-- 日期、地點與交通卡片 -->
+        <div class="bg-white rounded-3xl border-2 border-[#F2E4D4] p-4 sm:p-5 space-y-3.5 text-sm">
+          <div class="flex items-start gap-3">
+            <span class="w-9 h-9 rounded-2xl bg-lemon-light flex items-center justify-center text-lg shrink-0">📅</span>
+            <div>
+              <div class="text-xs font-bold text-cocoa-light">完整日期與開放時間</div>
+              <div id="modalDate" class="font-bold text-cocoa mt-0.5"></div>
+              <div id="modalHours" class="text-xs font-medium text-cocoa-light mt-0.5"></div>
+            </div>
+          </div>
+
+          <div class="border-t border-dashed border-[#F2E4D4]"></div>
+
+          <div class="flex items-start gap-3">
+            <span class="w-9 h-9 rounded-2xl bg-skycute-light flex items-center justify-center text-lg shrink-0">📍</span>
+            <div>
+              <div class="text-xs font-bold text-cocoa-light">詳細地點與交通建議</div>
+              <div id="modalLocation" class="font-bold text-cocoa mt-0.5"></div>
+              <div id="modalTransport" class="text-xs font-medium text-cocoa-light mt-1 leading-relaxed"></div>
+            </div>
+          </div>
+
+          <div class="border-t border-dashed border-[#F2E4D4]"></div>
+
+          <div class="flex items-start gap-3">
+            <span class="w-9 h-9 rounded-2xl bg-mint-light flex items-center justify-center text-lg shrink-0">🎟️</span>
+            <div>
+              <div class="text-xs font-bold text-cocoa-light">票價與報名方式</div>
+              <div id="modalTicket" class="font-bold text-cocoa mt-0.5 leading-relaxed"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 活動亮點清單 -->
+        <div class="bg-white rounded-3xl border-2 border-[#F2E4D4] p-4 sm:p-5">
+          <h4 class="text-sm font-black text-cocoa mb-3 flex items-center gap-1.5">
+            <span>✨</span> 活動必看亮點清單
+          </h4>
+          <ul id="modalHighlights" class="space-y-2 text-sm text-cocoa leading-relaxed">
+            <!-- JS 動態插入條列 -->
+          </ul>
+        </div>
+
+        <!-- 底部按鈕列 -->
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <a
+            id="googleCalendarLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-candy flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-skycute text-white border-2 border-skycute-dark font-bold text-sm"
+          >
+            <span>📅</span> 加入 Google 行事曆
+          </a>
+
+          <button
+            id="modalFavoriteBtn"
+            type="button"
+            class="btn-candy inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-strawberry-light text-strawberry-dark border-2 border-strawberry/50 font-bold text-sm cursor-pointer"
+          >
+            <span id="modalFavEmoji">🤍</span>
+            <span id="modalFavText">收藏活動</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // 1. 內建 21 筆 2026–2027 全台精選活動資料
+    // ==========================================
+    const EVENTS = [
+      {
+        id: 1,
+        emoji: "🎆",
+        title: "2026–2027 臺北最 High 新年城跨年晚會",
+        dateText: "2026/12/31 – 2027/01/01",
+        hours: "19:00 – 01:00（跨年煙火 00:00 施放）",
+        yearTags: ["2026", "2027"],
+        region: "北部",
+        city: "台北市",
+        category: "節慶",
+        isFree: true,
+        location: "台北市政府前市民廣場・台北 101",
+        transport: "搭乘台北捷運板南線至「市政府站」或淡水信義線至「台北 101／世貿站」步行即可抵達。",
+        ticket: "自由免費入場，跨年當天周邊實施交通管制，建議提早卡位。",
+        summary: "台北最具代表性的跨年盛會，搭配台北 101 璀璨跨年煙火秀。",
+        highlights: [
+          "🌟 超強歌手陣容接力開唱，一路嗨到 2027 年",
+          "🎆 00:00 準時施放台北 101 高空跨年煙火與光雕秀",
+          "🛍️ 周邊信義商圈百貨延長營業，美食逛街超方便"
+        ],
+        gcalStart: "20261231",
+        gcalEnd: "20270102"
+      },
+      {
+        id: 2,
+        emoji: "🎄",
+        title: "2026 新北歡樂耶誕城",
+        dateText: "2026/11/14 – 2027/01/01",
+        hours: "每日點燈 17:30 – 24:00（光雕秀每半小時一場）",
+        yearTags: ["2026", "2027"],
+        region: "北部",
+        city: "新北市",
+        category: "燈會",
+        isFree: true,
+        location: "新北市板橋區市民廣場・板橋車站站前廣場",
+        transport: "搭乘高鐵、台鐵、捷運板南線／環狀線至「板橋站」出口即達。",
+        ticket: "完全免費參觀，巨星演唱會同樣免費自由入場。",
+        summary: "全台灣冬天最夢幻的聖誕燈海與 3D 光雕投影城堡。",
+        highlights: [
+          "✨ 巨型聖誕樹與超好拍的浪漫燈飾天橋廊道",
+          "🎤 週末限定巨星耶誕演唱會，氣氛超級熱鬧",
+          "🎅 聖誕市集集結手作甜點、熱紅酒與可愛周邊"
+        ],
+        gcalStart: "20261114",
+        gcalEnd: "20270102"
+      },
+      {
+        id: 3,
+        emoji: "🏮",
+        title: "2026 台灣燈會（嘉義）",
+        dateText: "2026/03/03 – 2026/03/15",
+        hours: "平日 14:00 – 22:00／假日 10:00 – 22:00",
+        yearTags: ["2026"],
+        region: "南部",
+        city: "嘉義縣",
+        category: "燈會",
+        isFree: true,
+        location: "嘉義縣府前廣場・故宮南院周邊",
+        transport: "可搭乘高鐵至「嘉義站」轉乘免費燈會接駁專車直達會場。",
+        ticket: "免費入場，部分互動體驗區依現場排隊規定參加。",
+        summary: "年度國家級元宵燈會，融合在地文化與科技光影藝術。",
+        highlights: [
+          "🐉 主燈定時聲光展演，結合無人機與雷射水舞",
+          "🎨 多元主題燈區與國際友好城市特色花燈",
+          "🍜 集結嘉義雞肉飯、阿里山茶飲等在地美食市集"
+        ],
+        gcalStart: "20260303",
+        gcalEnd: "20260316"
+      },
+      {
+        id: 4,
+        emoji: "🐑",
+        title: "2027 台灣燈會「山海之間・慢城光苗」",
+        dateText: "2027/02/20 – 2027/03/07",
+        hours: "每日點燈 17:00 – 22:00（主燈秀每 30 分鐘）",
+        yearTags: ["2027"],
+        region: "中部",
+        city: "苗栗縣",
+        category: "燈會",
+        isFree: true,
+        location: "苗栗高鐵站特定區（後龍鎮）",
+        transport: "搭乘高鐵至「苗栗站」或台鐵至「豐富站」步行 5 分鐘即達。",
+        ticket: "完全免費入場，推薦搭乘大眾運輸避免塞車。",
+        summary: "2027 羊年主燈「昂首飛揚」高 23 公尺，打造浪漫慢城光影。",
+        highlights: [
+          "🐏 23 公尺巨型羊年主燈「昂首飛揚」超震撼",
+          "🌈 規劃山、海、人三大主題燈區與 13 個地方燈區",
+          "🌿 結合苗栗客庄、木雕與慢城特色手作體驗"
+        ],
+        gcalStart: "20270220",
+        gcalEnd: "20270308"
+      },
+      {
+        id: 5,
+        emoji: "🎸",
+        title: "2026 大港開唱 Megaport Festival",
+        dateText: "2026/03/28 – 2026/03/29",
+        hours: "每日 11:30 – 22:00",
+        yearTags: ["2026"],
+        region: "南部",
+        city: "高雄市",
+        category: "音樂祭",
+        isFree: false,
+        location: "高雄駁二藝術特區・大港橋周邊",
+        transport: "搭乘高雄捷運橘線至「鹽埕埔站」或輕軌至「駁二大義站／駁二蓬萊站」。",
+        ticket: "需購買單日票或雙日聯票（實名制線上售票）。",
+        summary: "南台灣最熱血的港灣獨立音樂祭，吹海風聽團超過癮！",
+        highlights: [
+          "🎶 多座港邊特色舞台，超過百組國內外樂團接力",
+          "⛴️ 搭乘「大港船」海上聽團體驗超特別",
+          "🍔 港灣美食與獨立文創市集逛到腳軟"
+        ],
+        gcalStart: "20260328",
+        gcalEnd: "20260330"
+      },
+      {
+        id: 6,
+        emoji: "🎆",
+        title: "2026 澎湖國際海上花火節",
+        dateText: "2026/05/04 – 2026/06/29",
+        hours: "施放時間 21:00（舞台表演 19:30 起）",
+        yearTags: ["2026"],
+        region: "離島",
+        city: "澎湖縣",
+        category: "節慶",
+        isFree: true,
+        location: "澎湖馬公市觀音亭園區",
+        transport: "從馬公市區步行約 10–15 分鐘或騎乘機車前往周邊停車場。",
+        ticket: "免費入場觀賞，建議提早 1 小時到場卡位。",
+        summary: "結合超萌跨界聯名無人機秀與海面煙火的夏日必訪盛典。",
+        highlights: [
+          "🛸 數百台無人機在夜空排列可愛圖案與煙火共舞",
+          "🌉 彩虹橋海面反射璀璨花火，手機隨手拍都像明信片",
+          "🍦 白天玩跳島、吃仙人掌冰，晚上看煙火超完美"
+        ],
+        gcalStart: "20260504",
+        gcalEnd: "20260630"
+      },
+      {
+        id: 7,
+        emoji: "🎈",
+        title: "2026 臺灣國際熱氣球嘉年華",
+        dateText: "2026/07/04 – 2026/08/20",
+        hours: "清晨場 05:30–07:00／傍晚場 17:00–19:00",
+        yearTags: ["2026"],
+        region: "東部",
+        city: "台東縣",
+        category: "節慶",
+        isFree: true,
+        location: "台東鹿野高台大草坪",
+        transport: "可搭乘台鐵至「鹿野站」轉乘台灣好行縱谷鹿野線或活動接駁車。",
+        ticket: "草坪觀賞免費（園區酌收汽車停車清潔費）；熱氣球繫留體驗需線上預約購票。",
+        summary: "藍天綠地配上超可愛造型熱氣球，療癒指數直接破表！",
+        highlights: [
+          "🎈 超過 20 顆各國可愛造型熱氣球輪番登場",
+          "✨ 晚間限定「熱氣球光雕音樂會」氣氛超浪漫",
+          "🧺 非常適合帶野餐墊坐在草坡上吹風看球"
+        ],
+        gcalStart: "20260704",
+        gcalEnd: "20260821"
+      },
+      {
+        id: 8,
+        emoji: "🏖️",
+        title: "2026 福隆國際沙雕藝術季",
+        dateText: "2026/05/23 – 2026/09/30",
+        hours: "每日 08:00 – 18:00（最後入場 17:30）",
+        yearTags: ["2026"],
+        region: "北部",
+        city: "新北市",
+        category: "展覽",
+        isFree: false,
+        location: "新北市貢寮區福隆海水浴場",
+        transport: "搭乘台鐵至「福隆站」，出站步行約 5 分鐘即可抵達。",
+        ticket: "需購買海水浴場門票（全票約 NT$220，依官方最新公告為準）。",
+        summary: "陽光、沙灘、海浪與超過 40 座鬼斧神工的可愛主題沙雕！",
+        highlights: [
+          "🏰 國際沙雕師聯手打造的超大型主題沙雕群",
+          "🌊 看完展覽還能直接在細白沙灘踏浪玩水",
+          "🍱 出站必吃經典福隆便當補充體力"
+        ],
+        gcalStart: "20260523",
+        gcalEnd: "20261001"
+      },
+      {
+        id: 9,
+        emoji: "📚",
+        title: "2027 台北國際書展",
+        dateText: "2027/02/02 – 2027/02/07",
+        hours: "10:00 – 18:00（週五、六延長至 22:00）",
+        yearTags: ["2027"],
+        region: "北部",
+        city: "台北市",
+        category: "展覽",
+        isFree: false,
+        location: "台北世貿中心一館",
+        transport: "搭乘台北捷運淡水信義線至「台北 101／世貿站」1 號出口。",
+        ticket: "需購票入場（18 歲以下、身障及持當日高鐵/台鐵遠程票證者享免費優惠）。",
+        summary: "愛書人與插畫迷的天堂，還有超可愛的繪本與文創周邊。",
+        highlights: [
+          "📖 數百家國內外出版社齊聚，新書優惠買不完",
+          "🎨 繪本與插畫專區超好逛，還有作者簽書見面會",
+          "🌏 主題國展館每年設計都超級有創意"
+        ],
+        gcalStart: "20270202",
+        gcalEnd: "20270208"
+      },
+      {
+        id: 10,
+        emoji: "🦉",
+        title: "2026 台北白晝之夜 Nuit Blanche",
+        dateText: "2026/10/17 – 2026/10/18",
+        hours: "18:00 – 隔日 06:00（跨夜 12 小時）",
+        yearTags: ["2026"],
+        region: "北部",
+        city: "台北市",
+        category: "展覽",
+        isFree: true,
+        location: "台北市大安區／信義區文化場域",
+        transport: "捷運多條路線可達，活動期間配合延長營運或加開接駁車。",
+        ticket: "完全免費參加，部分室內展演需提前免費索票。",
+        summary: "把整個台北變成大型夜間美術館，越夜越有趣！",
+        highlights: [
+          "🌙 跨夜開放的美術館、街頭裝置藝術與光影表演",
+          "🎭 街頭馬戲、即時音樂演出與創意市集",
+          "📸 適合與三五好友一起夜間散步探險"
+        ],
+        gcalStart: "20261017",
+        gcalEnd: "20261019"
+      },
+      {
+        id: 11,
+        emoji: "🎲",
+        title: "2026 金門中秋博狀元餅",
+        dateText: "2026/09/10 – 2026/09/27",
+        hours: "各鄉鎮場次 14:00 – 20:30（依官網為準）",
+        yearTags: ["2026"],
+        region: "離島",
+        city: "金門縣",
+        category: "節慶",
+        isFree: true,
+        location: "金門縣各鄉鎮廣場（金城總兵署等）",
+        transport: "搭機抵達金門尚義機場後，租借機車、汽車或搭乘公車前往各鄉鎮。",
+        ticket: "免費報名參加體驗，闖關有機會把狀元大獎抱回家！",
+        summary: "金門傳承三百年的趣味擲骰子文化，大小朋友都能一起玩！",
+        highlights: [
+          "🎲 六顆骰子一擲定勝負，體驗「狀元、榜眼、探花」樂趣",
+          "🥮 現場還有免費試吃金門在地傳統糕餅",
+          "🏮 古色古香的總兵署夜景搭配紅燈籠超有味道"
+        ],
+        gcalStart: "20260910",
+        gcalEnd: "20260928"
+      },
+      {
+        id: 12,
+        emoji: "🎻",
+        title: "2026 日月潭花火音樂嘉年華",
+        dateText: "2026/10/16 – 2026/11/15",
+        hours: "音樂會 19:00 開始（花火施放約 20:30）",
+        yearTags: ["2026"],
+        region: "中部",
+        city: "南投縣",
+        category: "音樂祭",
+        isFree: true,
+        location: "日月潭中興停車場・伊達邵碼頭",
+        transport: "從台中高鐵站搭乘台灣好行「日月潭線」直達水社遊客中心。",
+        ticket: "戶外音樂會與花火秀皆免費自由入場。",
+        summary: "湖光山色配交響樂與璀璨煙火，秋天最溫柔的約會行程。",
+        highlights: [
+          "🎼 湖畔露天交響音樂會，免費享受高水準演出",
+          "🎆 湖面倒映著五彩煙火，美到捨不得眨眼",
+          "🚲 白天可騎乘「全球最美單車道」環湖兜風"
+        ],
+        gcalStart: "20261016",
+        gcalEnd: "20261116"
+      },
+      {
+        id: 13,
+        emoji: "🏃",
+        title: "2026 臺北馬拉松 Taipei Marathon",
+        dateText: "2026/12/20",
+        hours: "06:30 起跑 – 12:30",
+        yearTags: ["2026"],
+        region: "北部",
+        city: "台北市",
+        category: "體育",
+        isFree: false,
+        location: "台北市政府前市民廣場 → 台北田徑場",
+        transport: "活動當天清晨台北捷運將提早發車，可搭乘至「市政府站」。",
+        ticket: "需提前線上報名抽籤並繳交報名費；路邊加油觀賽完全免費。",
+        summary: "台灣指標性金標籤城市路跑賽事，沿途風景與加油團超熱情！",
+        highlights: [
+          "🏅 世界田徑總會金標籤認證國際級賽事",
+          "👏 超過兩萬名國內外跑者齊聚台北街頭",
+          "📣 即使不跑步，在賽道旁當啦啦隊也非常熱血"
+        ],
+        gcalStart: "20261220",
+        gcalEnd: "20261221"
+      },
+      {
+        id: 14,
+        emoji: "🎨",
+        title: "2026 桃園地景藝術節",
+        dateText: "2026/09/18 – 2026/10/04",
+        hours: "平日 10:00 – 18:00／假日 10:00 – 20:00",
+        yearTags: ["2026"],
+        region: "北部",
+        city: "桃園市",
+        category: "展覽",
+        isFree: true,
+        location: "桃園市特色埤塘與海岸園區",
+        transport: "活動期間於高鐵桃園站／台鐵站設有免費接駁專車。",
+        ticket: "完全免費參觀，部分工作坊需提前線上報名。",
+        summary: "把大型可愛裝置藝術搬進大自然，週末踏青拍照首選！",
+        highlights: [
+          "📸 數十件國內外藝術家創作的戶外大型打卡地景",
+          "🛍️ 結合桃園在地小農市集與客家美食攤位",
+          "🎵 假日草地音樂會，超適合親子與情侶同遊"
+        ],
+        gcalStart: "20260918",
+        gcalEnd: "20261005"
+      },
+      {
+        id: 15,
+        emoji: "💨",
+        title: "2026 新竹國際風箏節",
+        dateText: "2026/09/05 – 2026/09/06",
+        hours: "15:00 – 20:00（夜光風箏 18:30 起）",
+        yearTags: ["2026"],
+        region: "北部",
+        city: "新竹市",
+        category: "節慶",
+        isFree: true,
+        location: "新竹漁港（南寮漁港）國際風箏賽場",
+        transport: "從新竹火車站搭乘免費活動接駁車直達新竹漁港。",
+        ticket: "免費入場，現場還有免費彩繪風箏體驗名額。",
+        summary: "仰望滿滿巨大海洋與動物造型風箏在藍天飛舞，療癒滿分！",
+        highlights: [
+          "🐳 超過 15 公尺巨型鯨魚與可愛動物造型軟體風箏",
+          "✨ 傍晚限定會發光的「夜光風箏」超夢幻",
+          "🍟 順便逛魚鱗天梯與波光市集吃炸物海鮮"
+        ],
+        gcalStart: "20260905",
+        gcalEnd: "20260907"
+      },
+      {
+        id: 16,
+        emoji: "🎷",
+        title: "2026 臺中爵士音樂節",
+        dateText: "2026/10/17 – 2026/10/25",
+        hours: "平日 17:30–21:30／假日 15:00–21:30",
+        yearTags: ["2026"],
+        region: "中部",
+        city: "台中市",
+        category: "音樂祭",
+        isFree: true,
+        location: "台中市民廣場・草悟道",
+        transport: "搭乘台中市區公車至「草悟道／市民廣場」或騎乘 YouBike。",
+        ticket: "完全免費入場，帶野餐墊即可輕鬆入座草皮。",
+        summary: "微涼秋夜坐在草地上聽爵士樂，台中最 Chill 的年度盛會！",
+        highlights: [
+          "🎺 集結多國頂尖爵士樂手輪番演出，氣氛超浪漫",
+          "🧺 草悟道周邊美食市集與文創小攤非常好逛",
+          "🐶 寵物友善開放空間，也常看到很多可愛毛孩"
+        ],
+        gcalStart: "20261017",
+        gcalEnd: "20261026"
+      },
+      {
+        id: 17,
+        emoji: "🌸",
+        title: "2026–2027 彰化月影燈季",
+        dateText: "2026/12/26 – 2027/02/28",
+        hours: "每日亮燈 17:30 – 22:00",
+        yearTags: ["2026", "2027"],
+        region: "中部",
+        city: "彰化縣",
+        category: "燈會",
+        isFree: true,
+        location: "彰化八卦山大佛風景區",
+        transport: "從彰化火車站搭乘公車或步行約 20 分鐘即可抵達。",
+        ticket: "完全免費參觀，還有限量可愛小提燈發放活動。",
+        summary: "把八卦山大佛風景區變成超好拍的粉嫩光影隧道！",
+        highlights: [
+          "💡 大佛光雕秀每晚定時演出，視覺效果超吸睛",
+          "🌈 整條天空步道掛滿暖色燈串，散步超級浪漫",
+          "🥟 下山還能順道吃彰化肉圓與麻糬"
+        ],
+        gcalStart: "20261226",
+        gcalEnd: "20270301"
+      },
+      {
+        id: 18,
+        emoji: "🏮",
+        title: "2027 台南月津港燈節",
+        dateText: "2027/01/23 – 2027/02/28",
+        hours: "每日點燈 17:30 – 23:00",
+        yearTags: ["2027"],
+        region: "南部",
+        city: "台南市",
+        category: "燈會",
+        isFree: true,
+        location: "台南鹽水月津港親水公園",
+        transport: "搭乘台鐵至「新營站」轉乘棕幹線公車即可抵達鹽水。",
+        ticket: "完全免費參觀，沿著水域步道自由散步欣賞。",
+        summary: "全台公認最有氣質的水岸藝術燈節，倒影美如畫！",
+        highlights: [
+          "💧 藝術家創作的水上漂浮光影作品，每件都超獨特",
+          "🏮 結合鹽水老街與古蹟巷弄，白天晚上都好拍",
+          "🍜 必吃鹽水意麵與在地傳統冰品"
+        ],
+        gcalStart: "20270123",
+        gcalEnd: "20270301"
+      },
+      {
+        id: 19,
+        emoji: "🌴",
+        title: "2026 屏東台灣祭 Taiwan Music Festival",
+        dateText: "2026/04/03 – 2026/04/05",
+        hours: "每日 13:00 – 22:00",
+        yearTags: ["2026"],
+        region: "南部",
+        city: "屏東縣",
+        category: "音樂祭",
+        isFree: true,
+        location: "屏東縣恆春鎮墾丁大灣遊憩區",
+        transport: "從左營高鐵站搭乘「墾丁快線」直達墾丁牌樓／大灣。",
+        ticket: "完全免費入場！連假最熱血的沙灘免費音樂祭。",
+        summary: "春假衝墾丁！在陽光沙灘旁免費聽數十組人氣樂團！",
+        highlights: [
+          "🌊 無敵海景搭配多舞台搖滾、流行與獨立樂團",
+          "🛍️ 超過百攤南國創意市集與手搖美食",
+          "☀️ 晚上還有墾丁大街可以繼續吃喝逛街"
+        ],
+        gcalStart: "20260403",
+        gcalEnd: "20260406"
+      },
+      {
+        id: 20,
+        emoji: "🧒",
+        title: "2026 宜蘭國際童玩藝術節",
+        dateText: "2026/07/04 – 2026/08/16",
+        hours: "每日 09:00 – 21:00",
+        yearTags: ["2026"],
+        region: "東部",
+        city: "宜蘭縣",
+        category: "節慶",
+        isFree: false,
+        location: "宜蘭冬山河親水公園",
+        transport: "從羅東轉運站搭乘台灣好行冬山河線或活動專車直達園區。",
+        ticket: "需購買入園門票（平日約 NT$250／假日 NT$350，依官方公告）。",
+        summary: "大人小孩夏天最愛的消暑水樂園與異國文化表演！",
+        highlights: [
+          "💦 多座超刺激又安全的大型戲水滑梯與噴水設施",
+          "💃 邀請多國頂尖民俗團隊帶來歡樂舞蹈演出",
+          "🌙 傍晚開放星光水舞秀與可愛文創手作市集"
+        ],
+        gcalStart: "20260704",
+        gcalEnd: "20260817"
+      },
+      {
+        id: 21,
+        emoji: "🛍️",
+        title: "2027 花蓮太平洋燈會 & 創意市集",
+        dateText: "2027/01/23 – 2027/02/21",
+        hours: "燈區 18:00 – 22:00（市集 17:00 起）",
+        yearTags: ["2027"],
+        region: "東部",
+        city: "花蓮縣",
+        category: "市集",
+        isFree: true,
+        location: "花蓮市日出大道・太平洋公園",
+        transport: "從花蓮火車站搭乘市區公車或計程車約 10 分鐘即可抵達。",
+        ticket: "免費入場，市集消費依各攤位定價。",
+        summary: "一邊吹太平洋海風、一邊逛年味滿滿的東部手作美食市集！",
+        highlights: [
+          "🌊 融合海洋元素的可愛主題主燈與水舞展演",
+          "🎁 集結花蓮在地文創手作、小米酒與特色伴手禮",
+          "🎶 週末加碼原住民樂團與街頭藝人熱情互動"
+        ],
+        gcalStart: "20270123",
+        gcalEnd: "20270222"
+      }
+    ];
+
+    // 類型對應馬卡龍配色
+    const CATEGORY_THEME = {
+      "音樂祭": { icon: "🎵", bg: "bg-strawberry-light", text: "text-strawberry-dark", border: "border-strawberry/40", pill: "bg-strawberry text-white border-strawberry-dark" },
+      "展覽":   { icon: "🖼️", bg: "bg-skycute-light",    text: "text-skycute-dark",    border: "border-skycute/50",    pill: "bg-skycute text-white border-skycute-dark" },
+      "節慶":   { icon: "🎉", bg: "bg-peach-light",      text: "text-[#E67740]",       border: "border-peach/60",      pill: "bg-peach text-cocoa border-[#E8986E]" },
+      "市集":   { icon: "🛍️", bg: "bg-lemon-light",      text: "text-[#B58900]",       border: "border-lemon",         pill: "bg-lemon text-cocoa border-[#E3C13B]" },
+      "體育":   { icon: "🏃", bg: "bg-mint-light",       text: "text-mint-dark",       border: "border-mint/60",       pill: "bg-mint text-cocoa border-mint-dark" },
+      "燈會":   { icon: "🏮", bg: "bg-[#F3E8FF]",        text: "text-[#7E57C2]",       border: "border-[#D1C4E9]",     pill: "bg-[#B39DDB] text-white border-[#9575CD]" }
+    };
+
+    const REGIONS = ["全部", "北部", "中部", "南部", "東部", "離島"];
+    const CATEGORIES = ["全部", "音樂祭", "展覽", "節慶", "市集", "體育", "燈會"];
+    const TIME_FILTERS = [
+      { key: "all",  label: "全部" },
+      { key: "2026", label: "2026 年" },
+      { key: "2027", label: "2027 年" },
+      { key: "free", label: "🎁 免費參加" }
+    ];
+    const FAVORITES_KEY = "tw_cute_events_2026_2027_favs";
+
+    // ==========================================
+    // 2. 狀態管理與 localStorage
+    // ==========================================
+    const state = {
+      search: "",
+      region: "全部",
+      category: "全部",
+      time: "all",
+      onlyFavorites: false,
+      favorites: loadFavorites(),
+      activeEventId: null
+    };
+
+    function loadFavorites() {
+      try {
+        const raw = localStorage.getItem(FAVORITES_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveFavorites() {
+      try {
+        localStorage.setItem(FAVORITES_KEY, JSON.stringify(state.favorites));
+      } catch (e) {
+        // 忽略無痕模式錯誤
+      }
+    }
+
+    function toggleFavorite(id, btnEl = null) {
+      const idx = state.favorites.indexOf(id);
+      if (idx > -1) {
+        state.favorites.splice(idx, 1);
+      } else {
+        state.favorites.push(id);
+        // 觸發可愛愛心跳動動畫
+        if (btnEl) {
+          btnEl.classList.remove("heart-pop");
+          void btnEl.offsetWidth;
+          btnEl.classList.add("heart-pop");
+        }
+      }
+      saveFavorites();
+      updateFavoriteUI();
+      renderEvents();
+      if (state.activeEventId === id) {
+        updateModalFavoriteBtn(id);
+      }
+    }
+
+    // ==========================================
+    // 3. DOM 元素
+    // ==========================================
+    const searchInput = document.getElementById("searchInput");
+    const clearSearchBtn = document.getElementById("clearSearchBtn");
+    const statTotal = document.getElementById("statTotal");
+    const statShown = document.getElementById("statShown");
+    const statFree = document.getElementById("statFree");
+    const regionFiltersEl = document.getElementById("regionFilters");
+    const categoryFiltersEl = document.getElementById("categoryFilters");
+    const timeFiltersEl = document.getElementById("timeFilters");
+    const quickResetBtn = document.getElementById("quickResetBtn");
+    const navAllBtn = document.getElementById("navAllBtn");
+    const navFavBtn = document.getElementById("navFavBtn");
+    const favoriteCountBadge = document.getElementById("favoriteCountBadge");
+    const favBanner = document.getElementById("favBanner");
+    const exitFavBtn = document.getElementById("exitFavBtn");
+    const logoResetBtn = document.getElementById("logoResetBtn");
+    const eventsGrid = document.getElementById("eventsGrid");
+    const emptyState = document.getElementById("emptyState");
+    const resetAllFiltersBtn = document.getElementById("resetAllFiltersBtn");
+
+    // Modal DOM
+    const eventModal = document.getElementById("eventModal");
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+    const modalBanner = document.getElementById("modalBanner");
+    const modalCategoryBadge = document.getElementById("modalCategoryBadge");
+    const modalRegionBadge = document.getElementById("modalRegionBadge");
+    const modalPriceBadge = document.getElementById("modalPriceBadge");
+    const modalEmoji = document.getElementById("modalEmoji");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalDate = document.getElementById("modalDate");
+    const modalHours = document.getElementById("modalHours");
+    const modalLocation = document.getElementById("modalLocation");
+    const modalTransport = document.getElementById("modalTransport");
+    const modalTicket = document.getElementById("modalTicket");
+    const modalHighlights = document.getElementById("modalHighlights");
+    const googleCalendarLink = document.getElementById("googleCalendarLink");
+    const modalFavoriteBtn = document.getElementById("modalFavoriteBtn");
+    const modalFavEmoji = document.getElementById("modalFavEmoji");
+    const modalFavText = document.getElementById("modalFavText");
+
+    // ==========================================
+    // 4. 篩選按鈕渲染
+    // ==========================================
+    function renderRegionButtons() {
+      regionFiltersEl.innerHTML = REGIONS.map(r => {
+        const active = state.region === r;
+        const cls = active
+          ? "bg-strawberry text-white border-strawberry-dark shadow-sm"
+          : "bg-cream text-cocoa border-[#EBDDD0] hover:border-strawberry";
+        return `
+          <button
+            type="button"
+            data-region="${r}"
+            class="btn-candy px-4 py-1.5 rounded-full border-2 text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer ${cls}"
+          >${r}</button>
+        `;
+      }).join("");
+
+      regionFiltersEl.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.region = btn.dataset.region;
+          renderRegionButtons();
+          renderEvents();
+        });
+      });
+    }
+
+    function renderCategoryButtons() {
+      categoryFiltersEl.innerHTML = CATEGORIES.map(c => {
+        const active = state.category === c;
+        const theme = CATEGORY_THEME[c];
+        const icon = theme ? `${theme.icon} ` : "✨ ";
+        const cls = active
+          ? (theme ? theme.pill : "bg-skycute text-white border-skycute-dark")
+          : "bg-cream text-cocoa border-[#EBDDD0] hover:border-skycute";
+        return `
+          <button
+            type="button"
+            data-category="${c}"
+            class="btn-candy px-3.5 py-1.5 rounded-full border-2 text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer ${cls}"
+          >${icon}${c}</button>
+        `;
+      }).join("");
+
+      categoryFiltersEl.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.category = btn.dataset.category;
+          renderCategoryButtons();
+          renderEvents();
+        });
+      });
+    }
+
+    function renderTimeButtons() {
+      timeFiltersEl.innerHTML = TIME_FILTERS.map(t => {
+        const active = state.time === t.key;
+        const cls = active
+          ? "bg-mint text-cocoa border-mint-dark"
+          : "bg-cream text-cocoa border-[#EBDDD0] hover:border-mint";
+        return `
+          <button
+            type="button"
+            data-time="${t.key}"
+            class="btn-candy px-3.5 py-1.5 rounded-full border-2 text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer ${cls}"
+          >${t.label}</button>
+        `;
+      }).join("");
+
+      timeFiltersEl.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.time = btn.dataset.time;
+          renderTimeButtons();
+          renderEvents();
+        });
+      });
+    }
+
+    function updateFavoriteUI() {
+      favoriteCountBadge.textContent = state.favorites.length;
+      if (state.onlyFavorites) {
+        navFavBtn.className = "btn-candy inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-strawberry text-white border-2 border-strawberry-dark cursor-pointer";
+        navAllBtn.className = "btn-candy px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-cocoa border-2 border-[#EBDDD0] cursor-pointer";
+        favBanner.classList.remove("hidden");
+      } else {
+        navFavBtn.className = "btn-candy inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-strawberry-light text-strawberry-dark border-2 border-strawberry/40 cursor-pointer";
+        navAllBtn.className = "btn-candy px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-lemon text-cocoa border-2 border-[#F0C83C] cursor-pointer";
+        favBanner.classList.add("hidden");
+      }
+    }
+
+    // ==========================================
+    // 5. 篩選邏輯與卡片渲染
+    // ==========================================
+    function getFilteredEvents() {
+      const kw = state.search.trim().toLowerCase();
+      return EVENTS.filter(ev => {
+        if (state.onlyFavorites && !state.favorites.includes(ev.id)) return false;
+        if (state.region !== "全部" && ev.region !== state.region) return false;
+        if (state.category !== "全部" && ev.category !== state.category) return false;
+        if (state.time === "2026" && !ev.yearTags.includes("2026")) return false;
+        if (state.time === "2027" && !ev.yearTags.includes("2027")) return false;
+        if (state.time === "free" && !ev.isFree) return false;
+        if (kw) {
+          const hay = `${ev.title} ${ev.city} ${ev.location} ${ev.summary} ${ev.region} ${ev.category} ${ev.isFree ? "免費" : "售票"}`.toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+    }
+
+    function updateQuickResetVisibility() {
+      const hasFilter = state.search.trim() !== "" || state.region !== "全部" || state.category !== "全部" || state.time !== "all";
+      quickResetBtn.classList.toggle("hidden", !hasFilter);
+    }
+
+    function renderEvents() {
+      const filtered = getFilteredEvents();
+      statTotal.textContent = EVENTS.length;
+      statShown.textContent = filtered.length;
+      statFree.textContent = EVENTS.filter(e => e.isFree).length;
+      updateQuickResetVisibility();
+
+      if (filtered.length === 0) {
+        eventsGrid.classList.add("hidden");
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      eventsGrid.classList.remove("hidden");
+
+      eventsGrid.innerHTML = filtered.map(ev => {
+        const theme = CATEGORY_THEME[ev.category] || { icon: "🎉", bg: "bg-peach-light", text: "text-cocoa", border: "border-peach/50" };
+        const isFav = state.favorites.includes(ev.id);
+
+        return `
+          <article
+            data-event-id="${ev.id}"
+            class="event-card bg-white rounded-3xl border-2 border-[#F2E4D4] overflow-hidden flex flex-col cursor-pointer group"
+          >
+            <!-- 可愛粉彩頂部標籤區塊 -->
+            <div class="relative ${theme.bg} px-5 pt-4 pb-4 border-b-2 border-dashed ${theme.border}">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white text-xs font-bold ${theme.text} shadow-sm">
+                    ${theme.icon} ${ev.category}
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-black ${ev.isFree ? 'bg-mint text-cocoa' : 'bg-lemon text-cocoa'} shadow-sm">
+                    ${ev.isFree ? '🎁 免費' : '🎟️ 售票'}
+                  </span>
+                </div>
+
+                <!-- 愛心收藏按鈕 -->
+                <button
+                  type="button"
+                  data-fav-id="${ev.id}"
+                  aria-label="${isFav ? '取消收藏' : '加入收藏'}"
+                  class="fav-btn w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-lg hover:scale-110 transition-transform cursor-pointer shrink-0"
+                >
+                  ${isFav ? '❤️' : '🤍'}
+                </button>
+              </div>
+
+              <!-- 大 Emoji 與日期 -->
+              <div class="mt-3 flex items-center gap-3">
+                <span class="w-12 h-12 rounded-2xl bg-white/90 flex items-center justify-center text-3xl shadow-sm group-hover:rotate-6 transition-transform shrink-0">
+                  ${ev.emoji}
+                </span>
+                <div class="min-w-0">
+                  <div class="inline-flex items-center gap-1 text-xs font-bold text-cocoa-light">
+                    <span>📍</span> ${ev.region}・${ev.city}
+                  </div>
+                  <div class="text-xs sm:text-sm font-black text-cocoa truncate mt-0.5">
+                    📅 ${ev.dateText}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 卡片內文 -->
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="text-lg font-black text-cocoa leading-snug group-hover:text-strawberry-dark transition-colors">
+                ${ev.title}
+              </h3>
+
+              <p class="mt-2.5 text-sm font-medium text-cocoa-light leading-relaxed flex-1">
+                ${ev.summary}
+              </p>
+
+              <!-- 底部 CTA 按鈕 -->
+              <button
+                type="button"
+                class="btn-candy mt-5 w-full py-2.5 rounded-full bg-cream group-hover:bg-strawberry group-hover:text-white border-2 border-[#EBDDD0] group-hover:border-strawberry-dark text-cocoa font-bold text-sm transition cursor-pointer"
+              >
+                查看詳細資訊 ✨
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      // 綁定卡片點擊開啟 Modal
+      eventsGrid.querySelectorAll("article[data-event-id]").forEach(card => {
+        card.addEventListener("click", (e) => {
+          if (e.target.closest(".fav-btn")) return;
+          openModal(Number(card.dataset.eventId));
+        });
+      });
+
+      // 綁定愛心按鈕
+      eventsGrid.querySelectorAll(".fav-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          toggleFavorite(Number(btn.dataset.favId), btn);
+        });
+      });
+    }
+
+    // ==========================================
+    // 6. 詳細資訊彈窗 (Modal) & Google 行事曆
+    // ==========================================
+    function buildGoogleCalendarUrl(ev) {
+      const base = "https://calendar.google.com/calendar/render?action=TEMPLATE";
+      const text = encodeURIComponent(ev.title);
+      const dates = `${ev.gcalStart}/${ev.gcalEnd}`;
+      const details = encodeURIComponent(`${ev.summary}\n\n【交通建議】${ev.transport}\n【票價／報名】${ev.ticket}`);
+      const location = encodeURIComponent(ev.location);
+      return `${base}&text=${text}&dates=${dates}&details=${details}&location=${location}`;
+    }
+
+    function updateModalFavoriteBtn(id) {
+      const isFav = state.favorites.includes(id);
+      if (isFav) {
+        modalFavoriteBtn.className = "btn-candy inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-strawberry text-white border-2 border-strawberry-dark font-bold text-sm cursor-pointer";
+        modalFavEmoji.textContent = "❤️";
+        modalFavText.textContent = "已收藏活動";
+      } else {
+        modalFavoriteBtn.className = "btn-candy inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-strawberry-light text-strawberry-dark border-2 border-strawberry/50 font-bold text-sm cursor-pointer";
+        modalFavEmoji.textContent = "🤍";
+        modalFavText.textContent = "收藏活動";
+      }
+    }
+
+    function openModal(id) {
+      const ev = EVENTS.find(item => item.id === id);
+      if (!ev) return;
+      state.activeEventId = id;
+
+      const theme = CATEGORY_THEME[ev.category] || { icon: "🎉", bg: "bg-peach-light", text: "text-cocoa" };
+      modalBanner.className = `relative p-6 sm:p-7 ${theme.bg} border-b-2 border-white`;
+      modalCategoryBadge.textContent = `${theme.icon} ${ev.category}`;
+      modalRegionBadge.textContent = `📍 ${ev.region}・${ev.city}`;
+      modalPriceBadge.textContent = ev.isFree ? "🎁 免費參加" : "🎟️ 售票／報名";
+      modalPriceBadge.className = `inline-flex items-center px-3 py-1 rounded-full text-xs font-black ${ev.isFree ? 'bg-mint text-cocoa' : 'bg-lemon text-cocoa'}`;
+      modalEmoji.textContent = ev.emoji;
+      modalTitle.textContent = ev.title;
+      modalDate.textContent = ev.dateText;
+      modalHours.textContent = `開放時間：${ev.hours}`;
+      modalLocation.textContent = ev.location;
+      modalTransport.textContent = `交通建議：${ev.transport}`;
+      modalTicket.textContent = ev.ticket;
+      modalHighlights.innerHTML = ev.highlights.map(h => `
+        <li class="flex items-start gap-2 bg-cream rounded-2xl px-3.5 py-2.5 border border-[#F2E4D4]">
+          <span>${h}</span>
+        </li>
+      `).join("");
+
+      googleCalendarLink.href = buildGoogleCalendarUrl(ev);
+      updateModalFavoriteBtn(id);
+
+      eventModal.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      eventModal.classList.add("hidden");
+      document.body.style.overflow = "";
+      state.activeEventId = null;
+    }
+
+    function resetAllFilters() {
+      state.search = "";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      state.region = "全部";
+      state.category = "全部";
+      state.time = "all";
+      state.onlyFavorites = false;
+      renderRegionButtons();
+      renderCategoryButtons();
+      renderTimeButtons();
+      updateFavoriteUI();
+      renderEvents();
+    }
+
+    // ==========================================
+    // 7. 事件綁定與初始化
+    // ==========================================
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      clearSearchBtn.classList.toggle("hidden", !state.search);
+      renderEvents();
+    });
+
+    clearSearchBtn.addEventListener("click", () => {
+      state.search = "";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      searchInput.focus();
+      renderEvents();
+    });
+
+    navAllBtn.addEventListener("click", () => {
+      state.onlyFavorites = false;
+      updateFavoriteUI();
+      renderEvents();
+    });
+
+    navFavBtn.addEventListener("click", () => {
+      state.onlyFavorites = !state.onlyFavorites;
+      updateFavoriteUI();
+      renderEvents();
+    });
+
+    exitFavBtn.addEventListener("click", () => {
+      state.onlyFavorites = false;
+      updateFavoriteUI();
+      renderEvents();
+    });
+
+    logoResetBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      resetAllFilters();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    quickResetBtn.addEventListener("click", resetAllFilters);
+    resetAllFiltersBtn.addEventListener("click", resetAllFilters);
+
+    closeModalBtn.addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", closeModal);
+    modalFavoriteBtn.addEventListener("click", () => {
+      if (state.activeEventId !== null) {
+        toggleFavorite(state.activeEventId, modalFavEmoji);
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !eventModal.classList.contains("hidden")) {
+        closeModal();
+      }
+    });
+
+    // 初始化渲染
+    renderRegionButtons();
+    renderCategoryButtons();
+    renderTimeButtons();
+    updateFavoriteUI();
+    renderEvents();
+  </script>
+</body>
+</html>
